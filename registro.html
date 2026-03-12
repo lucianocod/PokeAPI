@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<title>Registrar Entrenador</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+<h1>Registrar Entrenador</h1>
+
+<a href="index.html">Volver</a>
+
+<form id="formEntrenador">
+
+<label>Nombre</label>
+<input type="text" id="nombre" required>
+
+<label>Región</label>
+<select id="regiones"></select>
+
+<label>Edad</label>
+<input type="number" id="edad" required>
+
+<h3>Elegir Pokémon</h3>
+
+<div id="pokemonContainer"></div>
+
+<button type="submit">Registrar</button>
+
+</form>
+
+<script type="module" src="js/registro.js"></script>
+
+</body>
+</html>

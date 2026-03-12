@@ -1,0 +1,43 @@
+[
+  {
+    "nombre": "Ash",
+    "region": "Kanto",
+    "edad": 10,
+    "pokemones": [
+      {"nombre":"pikachu","tipo":"electric","altura":4},
+      {"nombre":"bulbasaur","tipo":"grass","altura":7}
+    ]
+  },
+  {
+    "nombre": "Misty",
+    "region": "Kanto",
+    "edad": 12,
+    "pokemones": [
+      {"nombre":"psyduck","tipo":"water","altura":8}
+    ]
+  },
+  {
+    "nombre": "Brock",
+    "region": "Kanto",
+    "edad": 15,
+    "pokemones": [
+      {"nombre":"onix","tipo":"rock","altura":88}
+    ]
+  },
+  {
+    "nombre": "Gary",
+    "region": "Kanto",
+    "edad": 10,
+    "pokemones": [
+      {"nombre":"eevee","tipo":"normal","altura":3}
+    ]
+  },
+  {
+    "nombre": "Cynthia",
+    "region": "Sinnoh",
+    "edad": 25,
+    "pokemones": [
+      {"nombre":"garchomp","tipo":"dragon","altura":19}
+    ]
+  }
+]
